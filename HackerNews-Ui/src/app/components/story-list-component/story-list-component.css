@@ -1,0 +1,29 @@
+.story-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+.story-item {
+  margin-bottom: 15px;
+}
+.search-box {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.story-card {
+  padding: 15px;
+}
+
+.story-title {
+  padding-bottom: 10px;
+}
+
+.story-title a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.story-title a:hover {
+  color: brown;
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackerNewsApi", "HackerNewsApi\HackerNewsApi.csproj", "{C946D0B1-EB3C-40D7-BD41-2155E2865896}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackerNewsApiTest", "HackerNewsApiTest\HackerNewsApiTest.csproj", "{54457872-5E1E-4EC6-9EE3-4A0B430CD96E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C946D0B1-EB3C-40D7-BD41-2155E2865896}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C946D0B1-EB3C-40D7-BD41-2155E2865896}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C946D0B1-EB3C-40D7-BD41-2155E2865896}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C946D0B1-EB3C-40D7-BD41-2155E2865896}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54457872-5E1E-4EC6-9EE3-4A0B430CD96E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54457872-5E1E-4EC6-9EE3-4A0B430CD96E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54457872-5E1E-4EC6-9EE3-4A0B430CD96E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54457872-5E1E-4EC6-9EE3-4A0B430CD96E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3920853-DB4E-423C-9FCA-E10FF4634003}
+	EndGlobalSection
+EndGlobal
